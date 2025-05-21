@@ -9,7 +9,7 @@ Shader "HolographicCard/StencilMask"
         Tags 
         { 
             "RenderType" = "Opaque"
-            "Queue" = "Geometry-1"
+            "Queue" = "Geometry"
             "RenderPipeline" = "UniversalPipeline"
         }
 
@@ -20,9 +20,11 @@ Shader "HolographicCard/StencilMask"
 				Ref[_StencilRef]
 				Comp Always
 				Pass Replace
+                Fail Keep
 			}
 
 			ZWrite Off
+            ColorMask 0
 
 			Tags
 			{
