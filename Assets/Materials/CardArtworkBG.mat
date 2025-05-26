@@ -126,7 +126,7 @@ Material:
     - _Holo_Factor: 10
     - _Holo_Modifier: 0
     - _Holo_Noise_Scale: 100
-    - _Holo_Offset: 0.5
+    - _Holo_Offset: 0.625
     - _Holo_Power: 4
     - _Holo_Rotation_Scroll_Speed: 2
     - _Holo_Strength: 0.75

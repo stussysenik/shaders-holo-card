@@ -184,6 +184,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Card 3D
       objectReference: {fileID: 0}
+    - target: {fileID: 4207977881630155793, guid: de9fb5452f5ba1848adaf310172d0f3b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8146242795791386185, guid: de9fb5452f5ba1848adaf310172d0f3b, type: 3}
       propertyPath: m_text
       value: 90
@@ -324,7 +328,7 @@ Transform:
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10, y: 0, z: -2}
+  m_LocalPosition: {x: 0, y: 0, z: -2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -710,7 +714,7 @@ Transform:
   m_GameObject: {fileID: 832575517}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -4, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -913,6 +917,10 @@ PrefabInstance:
     - target: {fileID: 9166171375345879995, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_Name
       value: Card
+      objectReference: {fileID: 0}
+    - target: {fileID: 9166171375345879995, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1117,15 +1125,39 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 100626836492444825, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 716625450896365690, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_text
       value: An actual Canada goose. Soars through the skies in V formation with
         silly friends.
       objectReference: {fileID: 0}
+    - target: {fileID: 2878090357207362265, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4227950640959697188, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5051584608519519400, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5346418083860701258, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d3dc0b383e4bbbc4d81582f07b5341dc, type: 2}
+    - target: {fileID: 5508999411142227984, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5515561516666157231, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1140,19 +1172,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.99999046
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.0043672994
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1160,7 +1192,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5725031055265665758, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -1169,6 +1201,10 @@ PrefabInstance:
     - target: {fileID: 6332543497441263861, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_text
       value: 280
+      objectReference: {fileID: 0}
+    - target: {fileID: 6582317931208711689, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7708588822100376675, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_text
@@ -1190,7 +1226,15 @@ PrefabInstance:
       propertyPath: m_text
       value: "Your opponent's Active Pok\xE9mon is now confused."
       objectReference: {fileID: 0}
+    - target: {fileID: 8618766030212949866, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8639771368675548164, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8964037520417553514, guid: cb9605bf63d82d849aebfd07c399cc50, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
